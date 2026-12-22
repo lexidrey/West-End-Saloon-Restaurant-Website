@@ -26,7 +26,10 @@ function HomeFeaturedSections() {
             src="images/drinks-rotated.jpg"
             alt="Drinks at West End Saloon"
           />
-          <button className="cowboy-text red-wood-button photo-button">
+          <button
+            className="cowboy-text red-wood-button photo-button"
+            onClick={() => navigate("/drinks")}
+          >
             ✯ DRINKS ✯
           </button>
         </div>
@@ -37,7 +40,10 @@ function HomeFeaturedSections() {
             src="images/atmosphere-2-cropped.jpg"
             alt="Atmosphere at West End Saloon"
           />
-          <button className="cowboy-text red-wood-button photo-button">
+          <button
+            className="cowboy-text red-wood-button photo-button"
+            onClick={() => navigate("/gallery")}
+          >
             ✯ ATMOSPHERE ✯
           </button>
         </div>
