@@ -1,0 +1,176 @@
+#main-food-section {
+  width: 100%;
+  height: 500px;
+  position: relative;
+}
+
+#out-back-cozy-lights-image {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#shrimp-salad-image {
+  position: absolute;
+  right: 150px;
+  top: 60px;
+  height: 80%;
+  /*object-fit: contain;*/
+  border-radius: 60%;
+}
+
+.food-categories {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  background-color: #8b5425;
+  margin: 0;
+  padding: 20px;
+}
+
+.food-content {
+  position: relative;
+  height: 305px;
+  width: 460px;
+}
+
+.food-page-food-pic {
+  height: 100%;
+  width: 100%;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.photo-button {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 35px;
+  letter-spacing: 2px;
+}
+
+#overlay-food-background {
+  position: absolute;
+  background-color: rgba(31, 43, 110, 0.9);
+  width: 600px;
+  height: 350px;
+  top: 90px;
+  left: 60px;
+  border-radius: 30%;
+  -webkit-mask-image: radial-gradient(
+    ellipse,
+    rgb(31, 43, 110) 40%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(ellipse, rgb(31, 43, 110) 40%, transparent 100%);
+}
+#overlay-food-content {
+  position: absolute;
+  width: 500px;
+  height: 350px;
+  top: 10px;
+  left: 15px;
+}
+#food-logo {
+  position: absolute;
+  top: 40%;
+  left: 25%;
+  bottom: 10px;
+  width: 160px;
+  border-radius: 50%;
+}
+#overlay-food {
+  position: absolute;
+  top: 62%;
+  left: 87%;
+  transform: translate(-50%, -50%);
+  color: white;
+  white-space: normal;
+  text-shadow:
+    -8px 6px 3px rgb(162, 18, 35),
+    -4px 9px 3px rgb(162, 18, 35),
+    0px 6px 3px rgb(162, 18, 35),
+    -9px 3px 3px rgb(162, 18, 35);
+}
+#overlay-food.short-title {
+  font-size: 130px;
+  line-height: 1;
+}
+#overlay-food.medium-title {
+  font-size: 100px;
+  line-height: 1;
+}
+#overlay-food.long-title {
+  font-size: 90px;
+  line-height: 1;
+}
+#overlay-food.really-long-title {
+  font-size: 70px;
+  line-height: 1;
+}
+.food-subcategory-menu {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  column-gap: 10px;
+  row-gap: 10px;
+  background-color: #8b5425; /* #dea36f; */
+  padding-left: 10px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  align-content: center;
+  align-items: center;
+}
+.subcategory-food-content {
+  display: flex;
+  position: relative;
+  height: fit-content;
+  align-items: center;
+  background-color: #efc492;
+  border-radius: 7px;
+}
+.all-text-content {
+  background-color: #efc492;
+  flex: 1;
+  align-self: stretch;
+  height: 325px;
+  padding-top: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 7px;
+}
+.subcategory-food-pic {
+  width: 345px;
+  height: 270px;
+  border-radius: 5px;
+  margin-left: 15px;
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+.subcategory-menu-item-name {
+  font-size: 50px;
+  line-height: 1;
+}
+.subcategory-menu-item-description {
+  width: 310px;
+}
+.subcategory-menu-item-price {
+  color: white;
+  background-image: url("/images/red-wood-cropped.jpg");
+  background-size: cover;
+  border-radius: 6px;
+  width: fit-content;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  border: 2px dotted rgb(239, 191, 31);
+  white-space: nowrap;
+  padding: 5px;
+  cursor: pointer;
+  position: relative;
+  font-size: 35px;
+  letter-spacing: 2px;
+}

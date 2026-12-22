@@ -1,0 +1,131 @@
+.image {
+  width: 100%;
+}
+
+#home-logo {
+  position: absolute;
+  top: 45%;
+  left: 20%;
+  bottom: 10px;
+  width: 160px;
+  border-radius: 50%;
+}
+
+#main-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+#west-end-saloon {
+  width: 100%;
+  position: relative;
+}
+
+#west-end-saloon img {
+  display: block;
+}
+
+#overlay-background {
+  position: absolute;
+  background-color: rgba(31, 43, 110, 0.9);
+  width: 600px;
+  height: 450px;
+  top: 110px;
+  left: 100px;
+  border-radius: 30%;
+  -webkit-mask-image: radial-gradient(
+    ellipse,
+    rgb(31, 43, 110) 40%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(ellipse, rgb(31, 43, 110) 40%, transparent 100%);
+}
+
+#overlay-content {
+  position: absolute;
+  width: 500px;
+  height: 350px;
+  top: 35px;
+  left: 50px;
+}
+
+#overlay-west-end {
+  position: absolute;
+  top: 50%;
+  left: 87%;
+  transform: translate(-50%, -50%);
+  color: white;
+  white-space: nowrap;
+  font-size: 75px;
+  text-shadow:
+    -8px 6px 3px rgb(162, 18, 35),
+    -4px 9px 3px rgb(162, 18, 35),
+    0px 6px 3px rgb(162, 18, 35),
+    -9px 3px 3px rgb(162, 18, 35);
+}
+
+#overlay-saloon {
+  position: absolute;
+  top: 75%;
+  left: 85%;
+  transform: translate(-50%, -50%);
+  color: white;
+  white-space: nowrap;
+  font-size: 130px;
+  text-shadow:
+    -8px 6px 3px rgb(162, 18, 35),
+    -4px 9px 3px rgb(162, 18, 35),
+    0px 6px 3px rgb(162, 18, 35),
+    -9px 3px 3px rgb(162, 18, 35);
+}
+
+#overlay-food-drinks-times {
+  position: absolute;
+  top: 100%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+#view-menu-button {
+  position: absolute;
+  top: 110%;
+  left: 43%;
+}
+
+#food-drinks-atmosphere {
+  width: 100%;
+  display: flex;
+  position: relative;
+  justify-content: space-evenly;
+  background-color: #8b5425;
+  height: 350px;
+  margin: 0;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  align-items: center;
+}
+
+.food-drinks-atmosphere-content {
+  position: relative;
+  height: 350px;
+  width: 480px;
+}
+
+.home-page-food-pic {
+  height: 100%;
+  width: 100%;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.photo-button {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 35px;
+  letter-spacing: 2px;
+}
